@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Alice Worker TTS",
+        "data": {
+          "url": "Worker URL (https://… without /tts)",
+          "api_key": "API_KEY"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid API_KEY",
+      "cannot_connect": "Check the Worker URL and both Cloudflare secrets"
+    },
+    "abort": {
+      "already_configured": "Worker already configured"
+    }
+  }
+}
